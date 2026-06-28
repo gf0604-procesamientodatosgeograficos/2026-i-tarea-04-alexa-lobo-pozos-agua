@@ -1,0 +1,531 @@
+﻿id,año_perforacion,tipo,uso,acuifero,profundidad_m,caudal_ls,provincia,latitud,longitud,fuente
+1,2012,doméstico,consumo humano,Tempisque,58.1,2.43,Guanacaste,10.29644,-85.6506,SENARA
+2,1980,doméstico,ganadería,Tortuguero,104.2,36.16,Limón,10.52456,-83.60485,SENARA
+3,2010,doméstico,riego,Tortuguero,96.3,13.34,Limón,9.72098,-83.37454,SENARA
+4,1993,municipal,industria,Colima,168.3,24.52,San José,9.50405,-83.62254,SENARA
+5,1991,municipal,ganadería,Nandayure,128.8,44.15,Guanacaste,10.27767,-85.47701,SENARA
+6,2004,doméstico,riego,Térraba,75.3,25.07,Puntarenas,8.74557,-83.44472,SENARA
+7,1983,industrial,industria,Térraba,41.9,25.82,Puntarenas,8.45217,-83.3716,SENARA
+8,1990,doméstico,consumo humano,Nandayure,118.7,3.18,Guanacaste,10.12174,-85.27306,SENARA
+9,2000,doméstico,ganadería,Tempisque,32.7,17.47,Guanacaste,10.74388,-85.64499,SENARA
+10,1990,doméstico,riego,Colima,60.1,27.71,Cartago,9.89088,-83.89688,SENARA
+11,1985,industrial,riego,Nicoya,152.7,18.01,Guanacaste,10.25269,-85.39493,SENARA
+12,1994,agrícola,riego,Parrita,19.6,19.19,Puntarenas,8.76209,-82.97902,SENARA
+13,2021,doméstico,industria,Reventazón,130.1,2.13,Cartago,10.02592,-83.86611,SENARA
+14,2008,agrícola,riego,San Carlos,133.5,24.35,Alajuela,10.19142,-84.58591,SENARA
+15,2015,doméstico,industria,Colima,102.1,21.75,Alajuela,10.19303,-84.39075,SENARA
+16,1991,industrial,ganadería,Colima,44.2,18.67,Cartago,9.58558,-83.55047,SENARA
+17,2008,industrial,industria,Tortuguero,99.3,3.55,Limón,10.26553,-83.50636,SENARA
+18,1989,doméstico,industria,Colima Superior,98.4,20.92,Heredia,10.641,-83.84909,SENARA
+19,1995,doméstico,riego,Reventazón,20.4,18.18,Cartago,9.85491,-84.00313,SENARA
+20,2005,doméstico,consumo humano,Nandayure,97.8,40.85,Guanacaste,10.12979,-84.92877,SENARA
+21,2015,agrícola,ganadería,Tempisque,142.4,35.81,Guanacaste,10.66949,-85.44933,SENARA
+22,2015,municipal,ganadería,Térraba,94.1,16.75,Puntarenas,9.97127,-84.7241,SENARA
+23,2019,agrícola,riego,Colima Superior,53.1,17.58,Heredia,10.71943,-83.78837,SENARA
+24,1990,doméstico,consumo humano,Barva,96.3,32.61,Alajuela,11.02541,-84.69391,SENARA
+25,2024,industrial,consumo humano,Colima,89.9,1.19,San José,9.63913,-83.96871,SENARA
+26,2020,doméstico,riego,Térraba,72.7,14.74,Puntarenas,9.19398,-83.24317,SENARA
+27,2016,doméstico,ganadería,Colima,57.9,18.89,Alajuela,10.82384,-84.3277,SENARA
+28,1993,municipal,riego,Nicoya,158.2,14.02,Guanacaste,10.73748,-85.64478,SENARA
+29,1987,industrial,industria,Barva,34.6,11.3,Heredia,10.56599,-83.91647,SENARA
+30,1981,doméstico,ganadería,Colima,123.7,27.14,Cartago,10.05636,-83.8335,SENARA
+31,2019,agrícola,industria,Colima,128.8,11.83,San José,9.4764,-83.48984,SENARA
+32,2002,agrícola,industria,Nicoya,72.5,37.48,Guanacaste,10.20228,-85.68977,SENARA
+33,1983,doméstico,riego,Térraba,50.8,4.18,Puntarenas,9.946,-85.25366,SENARA
+34,1982,doméstico,riego,Colima,99.3,10.81,Alajuela,10.8742,-84.23477,SENARA
+35,1995,industrial,ganadería,Barva,82.8,27.6,Heredia,10.70419,-84.10697,SENARA
+36,1996,doméstico,industria,Matina,97.2,47.73,Limón,9.48704,-83.4466,SENARA
+37,2020,doméstico,industria,Colima Superior,101.7,8.02,San José,9.25143,-83.72959,SENARA
+38,2007,doméstico,ganadería,Colima Superior,119.2,32.25,Heredia,10.57109,-84.07615,SENARA
+39,1989,agrícola,industria,Colima,125.6,14.77,San José,10.01872,-83.98883,SENARA
+40,2015,industrial,industria,San Carlos,99.3,29.7,Alajuela,10.14297,-84.26433,SENARA
+41,2005,doméstico,industria,Barva,30.2,28.64,Alajuela,10.33364,-84.45916,SENARA
+42,1987,agrícola,consumo humano,Reventazón,61.1,8.17,Cartago,9.85799,-83.96205,SENARA
+43,2024,doméstico,ganadería,Barva,38.3,31.02,Alajuela,10.22884,-84.36455,SENARA
+44,1986,doméstico,consumo humano,Colima,173.7,24.97,Alajuela,10.04461,-84.52999,SENARA
+45,2007,municipal,industria,Tortuguero,100.1,24.0,Limón,9.52474,-83.06811,SENARA
+46,1996,doméstico,industria,Reventazón,71.7,4.85,Cartago,9.81338,-83.47804,SENARA
+47,2008,agrícola,consumo humano,Tortuguero,119.4,37.22,Limón,10.35734,-83.47251,SENARA
+48,2015,doméstico,riego,Barva,116.3,4.87,Heredia,10.12776,-84.04695,SENARA
+49,1985,agrícola,riego,Matina,67.0,19.38,Limón,10.35428,-83.62926,SENARA
+50,2023,industrial,riego,Colima,119.5,22.24,Cartago,9.8968,-83.86026,SENARA
+51,1990,municipal,ganadería,Tárcoles,88.2,21.61,Puntarenas,9.52705,-84.45214,SENARA
+52,2017,agrícola,industria,Colima Superior,161.5,4.11,San José,9.77436,-84.11842,SENARA
+53,2003,agrícola,ganadería,Colima,71.7,15.7,San José,9.50555,-83.60079,SENARA
+54,1991,municipal,riego,Colima,116.6,27.9,Cartago,9.62559,-83.52181,SENARA
+55,2005,doméstico,industria,Tempisque,100.1,22.3,Guanacaste,10.37268,-85.61371,SENARA
+56,2017,municipal,industria,Colima Superior,61.1,2.71,San José,9.51191,-83.8947,SENARA
+57,1986,doméstico,ganadería,Barva,135.4,22.07,Alajuela,10.07493,-84.47675,SENARA
+58,2003,industrial,consumo humano,Nandayure,23.8,19.56,Guanacaste,10.1496,-85.51126,SENARA
+59,2024,doméstico,ganadería,Colima,179.5,17.38,Alajuela,10.45137,-84.51271,SENARA
+60,1995,agrícola,riego,Reventazón,38.0,9.61,Cartago,9.89221,-83.84787,SENARA
+61,1987,agrícola,consumo humano,Matina,46.1,35.01,Limón,9.55024,-82.66798,SENARA
+62,1991,doméstico,ganadería,Colima Superior,75.3,21.51,San José,9.46366,-83.94985,SENARA
+63,2014,doméstico,industria,Sixaola,46.9,7.0,Limón,9.5763,-83.42525,SENARA
+64,2011,agrícola,industria,Matina,114.6,43.81,Limón,9.69118,-82.97811,SENARA
+65,2004,doméstico,consumo humano,Nandayure,120.9,30.92,Guanacaste,10.94333,-85.60304,SENARA
+66,1983,doméstico,ganadería,Colima Superior,140.5,24.37,San José,10.06914,-83.96926,SENARA
+67,1980,agrícola,industria,Reventazón,49.8,4.03,Cartago,9.70658,-83.65728,SENARA
+68,2010,municipal,consumo humano,Tárcoles,74.1,7.37,Puntarenas,8.47023,-83.28099,SENARA
+69,2000,doméstico,ganadería,Tempisque,106.7,28.39,Guanacaste,10.34904,-85.08899,SENARA
+70,2003,municipal,ganadería,San Carlos,182.3,29.63,Alajuela,10.8208,-84.51555,SENARA
+71,1981,doméstico,riego,San Carlos,48.7,5.79,Alajuela,10.54779,-84.23143,SENARA
+72,1981,agrícola,consumo humano,San Carlos,112.4,27.78,Alajuela,10.24439,-84.39849,SENARA
+73,2009,municipal,consumo humano,Nicoya,139.0,27.92,Guanacaste,11.08861,-85.31269,SENARA
+74,1980,doméstico,industria,Colima,43.2,13.66,San José,9.89445,-84.329,SENARA
+75,2018,agrícola,consumo humano,Tárcoles,38.8,32.47,Puntarenas,9.28516,-83.15507,SENARA
+76,1996,doméstico,consumo humano,Barva,82.6,38.1,Alajuela,10.94167,-85.18311,SENARA
+77,1999,doméstico,consumo humano,Tempisque,79.6,3.55,Guanacaste,9.99252,-85.34674,SENARA
+78,1991,agrícola,consumo humano,Térraba,136.1,3.87,Puntarenas,8.84995,-83.17372,SENARA
+79,2021,doméstico,riego,Matina,92.5,12.59,Limón,9.59571,-83.31458,SENARA
+80,2024,agrícola,riego,Nicoya,168.6,30.63,Guanacaste,10.69403,-85.21313,SENARA
+81,1993,doméstico,ganadería,Colima Superior,48.1,20.01,Heredia,10.34552,-84.14548,SENARA
+82,2007,industrial,riego,Colima Superior,138.5,27.59,Heredia,10.75862,-84.05224,SENARA
+83,2007,agrícola,consumo humano,San Carlos,156.7,33.58,Alajuela,10.36188,-84.21666,SENARA
+84,2009,municipal,riego,Barva,55.7,16.23,Heredia,10.12506,-84.08916,SENARA
+85,2012,doméstico,ganadería,Colima,93.6,23.02,Cartago,9.70055,-83.64535,SENARA
+86,2012,agrícola,ganadería,Barva,62.6,26.13,Heredia,10.49762,-83.9564,SENARA
+87,2021,municipal,consumo humano,Térraba,118.8,14.51,Puntarenas,9.75194,-85.15086,SENARA
+88,1982,industrial,riego,Nicoya,35.2,42.85,Guanacaste,10.45396,-85.27233,SENARA
+89,2016,agrícola,industria,Colima,136.3,26.98,Cartago,9.82384,-83.66153,SENARA
+90,2017,agrícola,consumo humano,Tárcoles,25.8,17.07,Puntarenas,8.52754,-82.84448,SENARA
+91,2017,industrial,riego,Colima Superior,107.7,9.21,Heredia,10.76574,-84.14389,SENARA
+92,1988,doméstico,consumo humano,Matina,20.0,37.29,Limón,10.32638,-83.68791,SENARA
+93,2024,industrial,industria,Matina,10.2,8.12,Limón,9.90337,-83.22312,SENARA
+94,2004,doméstico,riego,Sixaola,53.2,8.47,Limón,9.1671,-82.99879,SENARA
+95,2014,agrícola,consumo humano,Nicoya,49.4,14.1,Guanacaste,10.06828,-85.58552,SENARA
+96,2018,industrial,ganadería,Tárcoles,56.8,11.1,Puntarenas,9.94923,-85.14727,SENARA
+97,2009,agrícola,riego,Térraba,56.4,19.46,Puntarenas,10.15893,-85.07122,SENARA
+98,2003,agrícola,industria,Parrita,136.9,33.77,Puntarenas,8.69085,-82.91976,SENARA
+99,2003,agrícola,ganadería,Tempisque,130.6,44.29,Guanacaste,10.47386,-84.77874,SENARA
+100,1995,industrial,riego,Tempisque,47.8,20.6,Guanacaste,10.65134,-85.66098,SENARA
+101,1990,doméstico,riego,Parrita,138.1,15.77,Puntarenas,10.10762,-84.77346,SENARA
+102,2021,agrícola,industria,San Carlos,35.4,11.49,Alajuela,9.9114,-84.51996,SENARA
+103,1997,municipal,ganadería,Térraba,90.7,15.27,Puntarenas,9.31493,-83.35209,SENARA
+104,2005,doméstico,consumo humano,Tempisque,89.4,14.5,Guanacaste,9.88296,-85.54589,SENARA
+105,2017,agrícola,riego,Tárcoles,68.4,9.4,Puntarenas,10.04599,-84.7648,SENARA
+106,1998,doméstico,riego,Colima Superior,32.7,20.48,San José,9.76701,-84.29731,SENARA
+107,2024,agrícola,riego,Matina,14.9,30.66,Limón,9.66738,-82.88712,SENARA
+108,2006,industrial,riego,Matina,76.3,22.21,Limón,10.27088,-83.33067,SENARA
+109,2021,doméstico,consumo humano,Colima,172.9,12.39,San José,9.71811,-83.99347,SENARA
+110,2000,doméstico,riego,Tárcoles,120.9,18.43,Puntarenas,9.88985,-84.69233,SENARA
+111,2004,industrial,industria,Colima Superior,96.9,9.8,San José,9.66762,-84.50273,SENARA
+112,2013,industrial,ganadería,Nicoya,108.8,23.81,Guanacaste,10.26104,-85.15122,SENARA
+113,1989,municipal,consumo humano,Matina,22.6,24.68,Limón,9.53395,-82.94803,SENARA
+114,1998,agrícola,consumo humano,Colima Superior,146.3,11.39,San José,9.31458,-83.51868,SENARA
+115,1994,municipal,industria,Nandayure,25.3,25.19,Guanacaste,10.3029,-84.91318,SENARA
+116,2009,agrícola,industria,Sixaola,12.5,39.99,Limón,9.77124,-83.36921,SENARA
+117,1984,doméstico,industria,Matina,111.8,44.76,Limón,9.51309,-83.18435,SENARA
+118,2013,doméstico,ganadería,Parrita,128.9,18.55,Puntarenas,8.89902,-82.80828,SENARA
+119,2007,municipal,industria,Colima,31.2,33.28,Alajuela,10.30252,-84.48796,SENARA
+120,2004,agrícola,ganadería,Térraba,74.0,23.17,Puntarenas,9.26584,-83.26188,SENARA
+121,1986,agrícola,riego,Sixaola,50.0,7.56,Limón,10.53495,-83.5133,SENARA
+122,2002,industrial,industria,San Carlos,67.1,10.4,Alajuela,10.07552,-84.42612,SENARA
+123,1991,agrícola,consumo humano,Nicoya,163.5,43.63,Guanacaste,10.25886,-84.88467,SENARA
+124,2006,doméstico,industria,Sixaola,46.5,34.48,Limón,10.53447,-83.72746,SENARA
+125,1988,doméstico,consumo humano,Colima,154.4,24.46,Alajuela,10.50507,-84.52156,SENARA
+126,1981,agrícola,consumo humano,Tortuguero,17.6,12.6,Limón,10.62201,-83.76108,SENARA
+127,1997,doméstico,industria,Matina,117.6,12.16,Limón,9.42915,-83.13503,SENARA
+128,2005,agrícola,consumo humano,San Carlos,38.7,34.17,Alajuela,10.05872,-84.23071,SENARA
+129,2000,doméstico,consumo humano,Tempisque,75.5,1.37,Guanacaste,9.94697,-85.6395,SENARA
+130,1993,doméstico,industria,Parrita,78.4,14.75,Puntarenas,8.78095,-83.5907,SENARA
+131,2019,doméstico,industria,Tempisque,23.2,36.7,Guanacaste,9.86185,-85.34803,SENARA
+132,1992,municipal,ganadería,Colima Superior,53.9,16.2,Heredia,10.46569,-83.9124,SENARA
+133,1988,doméstico,industria,Térraba,73.3,15.91,Puntarenas,8.44539,-82.91459,SENARA
+134,1987,municipal,industria,Barva,137.8,30.05,Heredia,10.09373,-84.11663,SENARA
+135,2004,agrícola,ganadería,Parrita,139.7,30.35,Puntarenas,10.25277,-84.8468,SENARA
+136,2018,agrícola,ganadería,Barva,80.3,1.5,Heredia,10.70364,-83.92245,SENARA
+137,2014,agrícola,riego,Colima,88.0,14.59,San José,9.66459,-83.98613,SENARA
+138,2018,agrícola,riego,Tárcoles,87.5,32.31,Puntarenas,8.61951,-83.04164,SENARA
+139,1995,agrícola,riego,Nicoya,43.8,39.34,Guanacaste,10.95614,-85.61087,SENARA
+140,2014,doméstico,ganadería,Térraba,84.1,15.72,Puntarenas,9.18429,-83.197,SENARA
+141,2017,agrícola,industria,Tempisque,88.7,28.89,Guanacaste,9.84807,-85.29729,SENARA
+142,1990,doméstico,industria,Colima Superior,115.2,24.11,Heredia,10.74555,-83.97378,SENARA
+143,1991,agrícola,ganadería,Colima,112.4,4.72,San José,9.83784,-84.43994,SENARA
+144,1984,agrícola,consumo humano,Tárcoles,80.6,19.76,Puntarenas,8.6028,-82.84477,SENARA
+145,1995,doméstico,consumo humano,Tempisque,65.4,33.47,Guanacaste,10.44728,-84.99985,SENARA
+146,2023,doméstico,consumo humano,Matina,77.2,28.23,Limón,10.1055,-83.43667,SENARA
+147,2006,industrial,ganadería,Tempisque,93.5,33.66,Guanacaste,10.0904,-85.28621,SENARA
+148,2001,doméstico,industria,Sixaola,119.3,21.04,Limón,9.81985,-83.0857,SENARA
+149,2024,doméstico,riego,Colima,193.3,15.91,Alajuela,10.50813,-84.54985,SENARA
+150,2014,agrícola,consumo humano,Parrita,95.2,34.61,Puntarenas,8.93484,-83.51527,SENARA
+151,1997,agrícola,riego,Tortuguero,104.4,16.48,Limón,10.02508,-83.14656,SENARA
+152,1991,industrial,consumo humano,Barva,122.6,33.44,Heredia,10.65007,-83.90936,SENARA
+153,2017,doméstico,riego,Colima Superior,117.9,18.74,Heredia,10.68123,-83.85292,SENARA
+154,2023,doméstico,consumo humano,Nicoya,114.0,30.73,Guanacaste,10.51891,-85.39516,SENARA
+155,1981,doméstico,riego,Tempisque,135.0,12.88,Guanacaste,10.2991,-85.59841,SENARA
+156,2015,municipal,riego,Reventazón,82.0,17.44,Cartago,9.87189,-83.5609,SENARA
+157,1995,doméstico,industria,Nandayure,48.7,7.27,Guanacaste,10.58963,-85.5341,SENARA
+158,2003,municipal,riego,Colima,126.0,1.36,Cartago,9.67334,-83.44734,SENARA
+159,1991,doméstico,riego,Reventazón,127.1,23.92,Cartago,9.76399,-83.8636,SENARA
+160,1996,agrícola,consumo humano,Térraba,17.0,11.4,Puntarenas,9.76592,-85.11676,SENARA
+161,1989,doméstico,riego,Parrita,31.5,9.28,Puntarenas,10.21862,-84.81719,SENARA
+162,2007,agrícola,consumo humano,Térraba,80.4,30.84,Puntarenas,8.80804,-83.36959,SENARA
+163,2001,doméstico,consumo humano,Matina,112.1,35.49,Limón,9.58241,-83.17262,SENARA
+164,1991,industrial,industria,Tempisque,36.0,5.24,Guanacaste,10.43407,-85.4205,SENARA
+165,1995,doméstico,riego,Nandayure,104.0,29.06,Guanacaste,10.1334,-85.69324,SENARA
+166,1985,municipal,ganadería,Nicoya,158.9,9.35,Guanacaste,10.5487,-85.08286,SENARA
+167,1988,doméstico,ganadería,Tárcoles,129.2,4.47,Puntarenas,8.60284,-82.98908,SENARA
+168,1990,municipal,industria,Colima,71.4,18.44,Cartago,9.58679,-83.53146,SENARA
+169,1983,doméstico,ganadería,Colima,153.2,7.36,Alajuela,10.18892,-84.5563,SENARA
+170,1983,municipal,industria,Barva,113.1,9.1,Alajuela,9.97909,-84.49715,SENARA
+171,2019,doméstico,industria,Tempisque,104.6,32.54,Guanacaste,10.58544,-85.56322,SENARA
+172,2012,industrial,consumo humano,Parrita,47.8,21.64,Puntarenas,8.85926,-83.43058,SENARA
+173,2012,doméstico,ganadería,Nicoya,154.1,17.56,Guanacaste,10.35012,-85.22842,SENARA
+174,2022,agrícola,consumo humano,Colima Superior,132.4,17.87,Heredia,10.74709,-83.80738,SENARA
+175,1991,doméstico,industria,Colima,98.5,14.78,Cartago,9.72244,-83.80683,SENARA
+176,1981,agrícola,ganadería,Colima Superior,114.6,9.17,Heredia,10.69616,-83.85118,SENARA
+177,1988,agrícola,ganadería,Reventazón,119.1,16.58,Cartago,9.90909,-83.50339,SENARA
+178,2004,doméstico,industria,Nicoya,119.8,8.48,Guanacaste,10.44639,-85.52795,SENARA
+179,1991,industrial,industria,Colima,77.5,3.81,Cartago,9.89767,-83.86669,SENARA
+180,1984,agrícola,industria,San Carlos,191.9,15.72,Alajuela,10.51364,-84.30991,SENARA
+181,1989,agrícola,ganadería,Colima,152.4,36.9,Alajuela,10.97825,-85.31241,SENARA
+182,2020,doméstico,industria,Colima,78.7,10.97,Alajuela,10.20131,-84.28911,SENARA
+183,2007,industrial,consumo humano,Matina,89.8,35.79,Limón,10.11191,-83.30663,SENARA
+184,1995,agrícola,industria,Colima,71.2,22.68,Cartago,9.71558,-83.64156,SENARA
+185,1993,doméstico,ganadería,Colima Superior,90.4,18.92,San José,9.59259,-83.98812,SENARA
+186,2015,agrícola,consumo humano,Colima,73.2,15.08,San José,9.12939,-83.63203,SENARA
+187,2010,doméstico,ganadería,Nicoya,69.8,26.44,Guanacaste,10.89999,-85.86013,SENARA
+188,2004,agrícola,riego,San Carlos,115.7,11.56,Alajuela,10.19449,-84.4703,SENARA
+189,2008,agrícola,ganadería,Nicoya,142.6,8.69,Guanacaste,10.13748,-85.3488,SENARA
+190,2013,agrícola,riego,Colima,104.7,12.35,Alajuela,10.26907,-84.43794,SENARA
+191,1994,agrícola,consumo humano,Colima Superior,80.7,18.95,Heredia,10.18296,-83.96206,SENARA
+192,1988,doméstico,consumo humano,San Carlos,149.4,5.92,Alajuela,10.70635,-85.03905,SENARA
+193,2015,industrial,ganadería,Nicoya,32.3,10.69,Guanacaste,10.3295,-84.84,SENARA
+194,1992,doméstico,industria,Reventazón,25.6,7.46,Cartago,10.10187,-83.87911,SENARA
+195,1981,industrial,industria,Térraba,101.6,12.16,Puntarenas,9.84158,-85.17223,SENARA
+196,1988,doméstico,ganadería,Nandayure,38.0,35.06,Guanacaste,9.82581,-85.23285,SENARA
+197,1989,doméstico,riego,Tortuguero,108.5,39.15,Limón,9.9247,-83.03036,SENARA
+198,2018,doméstico,ganadería,Colima Superior,99.5,8.18,San José,9.58626,-84.41851,SENARA
+199,2000,agrícola,industria,Nandayure,141.7,3.01,Guanacaste,10.60476,-85.55656,SENARA
+200,2000,doméstico,industria,San Carlos,77.5,32.25,Alajuela,10.55345,-84.48948,SENARA
+201,2015,municipal,industria,Barva,91.7,9.44,Heredia,10.16424,-84.05391,SENARA
+202,2000,municipal,consumo humano,Colima Superior,68.8,13.41,Heredia,10.37151,-83.98504,SENARA
+203,1994,agrícola,ganadería,Barva,106.4,4.8,Heredia,10.4812,-84.1263,SENARA
+204,2020,municipal,industria,Matina,83.6,24.25,Limón,10.46104,-83.74404,SENARA
+205,2001,doméstico,consumo humano,Tempisque,117.6,30.8,Guanacaste,10.74277,-85.18259,SENARA
+206,1989,doméstico,riego,Sixaola,47.8,38.24,Limón,9.81947,-83.22259,SENARA
+207,2003,agrícola,industria,Matina,12.9,9.4,Limón,10.667,-83.59405,SENARA
+208,2020,industrial,consumo humano,Parrita,81.7,0.75,Puntarenas,8.74603,-83.334,SENARA
+209,1984,agrícola,riego,Parrita,93.3,14.32,Puntarenas,8.96596,-82.98017,SENARA
+210,2009,industrial,industria,Tempisque,127.0,33.76,Guanacaste,10.15959,-85.39196,SENARA
+211,2019,industrial,industria,Nandayure,82.1,44.92,Guanacaste,10.49177,-84.80606,SENARA
+212,2013,agrícola,consumo humano,Colima,27.5,11.88,Cartago,9.71783,-83.48787,SENARA
+213,2000,agrícola,riego,Colima Superior,110.9,12.82,San José,9.90805,-84.10952,SENARA
+214,1984,agrícola,industria,Parrita,57.0,34.81,Puntarenas,10.24419,-84.74444,SENARA
+215,2017,doméstico,consumo humano,Sixaola,77.6,44.46,Limón,9.21811,-83.00152,SENARA
+216,2007,agrícola,industria,Colima,33.2,19.96,Cartago,9.76126,-83.44375,SENARA
+217,1986,doméstico,ganadería,Barva,101.3,6.77,Alajuela,10.3881,-84.2326,SENARA
+218,1997,doméstico,consumo humano,Colima,91.8,11.19,Cartago,9.88537,-83.66064,SENARA
+219,2005,agrícola,consumo humano,Nandayure,41.4,25.18,Guanacaste,10.57556,-85.15947,SENARA
+220,2001,agrícola,ganadería,Colima,82.4,0.58,San José,9.84184,-84.26707,SENARA
+221,1990,agrícola,consumo humano,San Carlos,63.8,9.51,Alajuela,10.83769,-84.59357,SENARA
+222,1985,agrícola,industria,Colima,83.7,8.19,San José,9.37734,-83.6989,SENARA
+223,2004,agrícola,consumo humano,Tortuguero,70.5,43.28,Limón,10.61969,-83.63491,SENARA
+224,2003,municipal,ganadería,Matina,93.8,34.91,Limón,10.33367,-83.62017,SENARA
+225,2007,doméstico,ganadería,Colima Superior,32.7,18.78,San José,10.16476,-83.94927,SENARA
+226,1988,doméstico,ganadería,Nandayure,51.8,12.82,Guanacaste,10.29955,-85.0387,SENARA
+227,1986,agrícola,riego,Reventazón,23.6,18.24,Cartago,9.98883,-83.82253,SENARA
+228,1982,industrial,ganadería,Nicoya,137.3,17.99,Guanacaste,10.25831,-84.93176,SENARA
+229,2020,agrícola,consumo humano,Colima,107.4,10.89,San José,9.91786,-84.01847,SENARA
+230,1980,agrícola,industria,Tortuguero,85.2,13.22,Limón,10.6354,-83.60582,SENARA
+231,2011,agrícola,riego,Sixaola,75.6,7.45,Limón,10.71873,-83.6491,SENARA
+232,1984,municipal,riego,Colima,55.6,8.37,San José,9.64846,-84.19885,SENARA
+233,1995,agrícola,consumo humano,Tárcoles,108.5,25.22,Puntarenas,8.85911,-83.36806,SENARA
+234,2003,doméstico,ganadería,Reventazón,32.8,5.85,Cartago,9.83273,-83.91703,SENARA
+235,1986,agrícola,consumo humano,Colima Superior,112.0,5.89,Heredia,10.39805,-83.92165,SENARA
+236,2024,doméstico,consumo humano,Nandayure,115.9,7.67,Guanacaste,10.36327,-84.94577,SENARA
+237,1999,doméstico,riego,Nicoya,107.8,27.81,Guanacaste,9.87825,-85.26014,SENARA
+238,1997,agrícola,riego,Nicoya,147.2,24.36,Guanacaste,10.34755,-85.52546,SENARA
+239,2018,agrícola,industria,Nandayure,138.7,9.24,Guanacaste,11.0634,-85.34733,SENARA
+240,2011,doméstico,ganadería,Nicoya,47.7,34.34,Guanacaste,10.17659,-84.95993,SENARA
+241,2001,agrícola,ganadería,Nandayure,105.4,8.67,Guanacaste,10.71438,-85.50863,SENARA
+242,2006,doméstico,industria,Barva,48.9,14.68,Alajuela,10.38229,-84.25762,SENARA
+243,2024,doméstico,riego,Colima,168.9,23.45,Alajuela,9.95506,-84.56041,SENARA
+244,2015,municipal,consumo humano,Colima,119.0,8.19,Cartago,9.7153,-83.78697,SENARA
+245,1992,doméstico,industria,Tempisque,90.2,25.98,Guanacaste,9.93607,-85.44847,SENARA
+246,1988,agrícola,riego,Barva,142.2,11.19,Alajuela,10.05734,-84.51983,SENARA
+247,1989,doméstico,consumo humano,Colima Superior,150.6,20.31,Heredia,10.11952,-84.04935,SENARA
+248,2013,doméstico,riego,Tempisque,168.9,35.74,Guanacaste,10.8938,-85.4385,SENARA
+249,1984,municipal,industria,Nandayure,113.2,27.71,Guanacaste,10.41998,-85.28189,SENARA
+250,2013,doméstico,ganadería,Colima Superior,169.9,8.04,San José,9.99221,-83.91998,SENARA
+251,1997,industrial,consumo humano,Tempisque,22.8,15.43,Guanacaste,10.65136,-85.26273,SENARA
+252,1989,industrial,industria,Térraba,123.6,19.21,Puntarenas,8.67703,-83.16092,SENARA
+253,1991,doméstico,industria,Nicoya,24.5,25.82,Guanacaste,10.41239,-85.76348,SENARA
+254,1991,agrícola,riego,Nandayure,79.0,38.49,Guanacaste,10.53263,-85.55336,SENARA
+255,1989,doméstico,riego,Tortuguero,45.3,48.68,Limón,10.59469,-83.73903,SENARA
+256,2019,industrial,riego,Tempisque,93.9,19.24,Guanacaste,11.07284,-85.3581,SENARA
+257,2009,doméstico,industria,Nandayure,75.2,29.13,Guanacaste,10.20504,-85.34648,SENARA
+258,1984,agrícola,consumo humano,Tárcoles,136.7,11.72,Puntarenas,9.29645,-83.44668,SENARA
+259,2005,agrícola,ganadería,Colima Superior,120.0,29.27,Heredia,10.60078,-84.04614,SENARA
+260,2009,agrícola,ganadería,Reventazón,123.0,16.04,Cartago,10.01052,-83.80839,SENARA
+261,2010,doméstico,industria,Barva,47.3,7.78,Heredia,10.25002,-84.04702,SENARA
+262,1991,agrícola,riego,Nicoya,75.1,31.48,Guanacaste,9.92916,-85.45465,SENARA
+263,2022,municipal,riego,Tárcoles,56.7,24.0,Puntarenas,9.26976,-83.34584,SENARA
+264,2011,industrial,industria,Colima,73.5,34.56,Alajuela,10.82887,-84.23961,SENARA
+265,2000,doméstico,consumo humano,Térraba,39.7,21.83,Puntarenas,9.18,-83.45578,SENARA
+266,1990,industrial,consumo humano,Colima,67.2,28.65,Alajuela,10.42072,-84.553,SENARA
+267,2018,municipal,industria,Reventazón,126.5,28.01,Cartago,9.85892,-83.39919,SENARA
+268,1980,industrial,riego,Colima Superior,79.0,20.68,San José,9.24515,-83.60056,SENARA
+269,1999,municipal,consumo humano,Colima,149.1,34.73,Alajuela,10.89428,-84.60462,SENARA
+270,2008,doméstico,ganadería,Térraba,96.0,3.83,Puntarenas,8.47873,-83.05381,SENARA
+271,1987,agrícola,industria,Barva,73.0,34.74,Heredia,10.42897,-84.02428,SENARA
+272,1990,doméstico,consumo humano,Tempisque,48.9,5.95,Guanacaste,10.82223,-85.79298,SENARA
+273,1991,agrícola,consumo humano,Colima Superior,149.6,9.91,San José,9.71199,-84.01463,SENARA
+274,1985,doméstico,industria,Barva,140.9,2.9,Alajuela,10.47524,-84.21126,SENARA
+275,1991,municipal,riego,Matina,87.0,10.91,Limón,10.57438,-83.52071,SENARA
+276,2013,municipal,ganadería,Tárcoles,90.0,2.25,Puntarenas,8.6933,-82.93896,SENARA
+277,1999,industrial,industria,Barva,185.7,35.54,Alajuela,9.9102,-84.58436,SENARA
+278,1991,municipal,industria,Nicoya,23.2,12.55,Guanacaste,9.92517,-85.5028,SENARA
+279,2021,doméstico,ganadería,Sixaola,66.9,3.22,Limón,10.24426,-83.67229,SENARA
+280,1989,doméstico,consumo humano,Tempisque,65.4,41.69,Guanacaste,10.39536,-85.1446,SENARA
+281,2016,doméstico,consumo humano,Térraba,145.1,31.25,Puntarenas,9.98439,-84.59153,SENARA
+282,2020,municipal,industria,Tempisque,128.9,16.41,Guanacaste,10.95152,-85.69325,SENARA
+283,1984,doméstico,ganadería,Sixaola,61.3,31.25,Limón,10.69467,-83.65889,SENARA
+284,2007,doméstico,industria,Nicoya,102.7,39.81,Guanacaste,10.27526,-85.199,SENARA
+285,1986,doméstico,consumo humano,Térraba,65.7,18.42,Puntarenas,9.90884,-84.93045,SENARA
+286,1996,doméstico,ganadería,Matina,112.5,32.16,Limón,10.49361,-83.61112,SENARA
+287,2020,agrícola,consumo humano,Sixaola,50.8,36.57,Limón,9.53883,-83.48314,SENARA
+288,2021,doméstico,ganadería,Tárcoles,92.0,2.93,Puntarenas,8.6259,-83.44959,SENARA
+289,2005,municipal,consumo humano,Tárcoles,137.3,13.93,Puntarenas,8.74534,-83.03867,SENARA
+290,2017,agrícola,industria,Tárcoles,29.1,29.97,Puntarenas,9.86328,-85.19034,SENARA
+291,1988,doméstico,industria,Nandayure,49.1,44.11,Guanacaste,11.08739,-85.57952,SENARA
+292,1989,agrícola,ganadería,Térraba,49.9,2.42,Puntarenas,8.7247,-83.43005,SENARA
+293,1996,doméstico,riego,Colima,171.2,21.22,Alajuela,10.05048,-84.23048,SENARA
+294,1980,municipal,riego,Térraba,44.0,31.23,Puntarenas,9.11101,-83.13534,SENARA
+295,2010,doméstico,industria,Barva,139.8,15.87,Heredia,10.68543,-83.82723,SENARA
+296,2005,industrial,ganadería,Colima Superior,100.5,17.18,San José,9.47871,-84.01085,SENARA
+297,1991,doméstico,ganadería,Tortuguero,96.9,41.72,Limón,10.10129,-83.31504,SENARA
+298,1983,doméstico,ganadería,Colima Superior,127.4,26.99,Heredia,10.22341,-84.11177,SENARA
+299,2003,agrícola,ganadería,Colima,127.0,8.67,San José,9.24504,-83.78261,SENARA
+300,2017,agrícola,riego,Colima,121.2,14.47,San José,9.38152,-83.8151,SENARA
+301,2000,doméstico,riego,Sixaola,87.4,35.35,Limón,10.14962,-83.4466,SENARA
+302,2017,industrial,riego,Colima,198.2,32.42,Alajuela,10.85825,-85.35178,SENARA
+303,1990,doméstico,riego,Reventazón,35.5,12.25,Cartago,9.97092,-83.77402,SENARA
+304,1988,municipal,industria,Tempisque,112.7,18.19,Guanacaste,10.86308,-85.8541,SENARA
+305,1988,industrial,riego,Nicoya,130.4,35.09,Guanacaste,10.44217,-85.09224,SENARA
+306,2024,agrícola,industria,Tempisque,129.7,7.25,Guanacaste,10.27386,-85.23435,SENARA
+307,2020,doméstico,industria,Barva,77.0,7.78,Alajuela,10.42648,-84.28439,SENARA
+308,1996,industrial,riego,Colima,56.0,24.04,Alajuela,10.26455,-84.39896,SENARA
+309,2015,industrial,industria,Colima,97.1,22.7,San José,9.47099,-83.58424,SENARA
+310,1990,agrícola,riego,Colima Superior,116.2,20.12,San José,9.78506,-84.22205,SENARA
+311,2005,municipal,ganadería,Tempisque,144.3,27.13,Guanacaste,10.68888,-85.1767,SENARA
+312,2017,doméstico,ganadería,Tortuguero,44.7,36.97,Limón,10.40933,-83.79408,SENARA
+313,2023,agrícola,ganadería,Reventazón,32.7,11.8,Cartago,9.6059,-83.54499,SENARA
+314,1994,doméstico,ganadería,Barva,116.9,19.13,Heredia,10.05273,-84.14445,SENARA
+315,1991,doméstico,ganadería,Sixaola,108.0,2.98,Limón,10.13094,-83.57841,SENARA
+316,2004,agrícola,industria,Tárcoles,49.2,12.15,Puntarenas,10.12968,-84.83562,SENARA
+317,1998,doméstico,consumo humano,Tempisque,53.4,23.5,Guanacaste,10.02222,-85.50918,SENARA
+318,1994,municipal,ganadería,Nicoya,151.5,43.67,Guanacaste,10.847,-85.4974,SENARA
+319,1986,agrícola,consumo humano,Barva,110.1,12.22,Alajuela,10.67155,-84.39912,SENARA
+320,1998,doméstico,ganadería,Colima,121.8,25.77,Alajuela,10.69991,-84.55675,SENARA
+321,2004,industrial,ganadería,San Carlos,189.0,26.2,Alajuela,10.99511,-84.48719,SENARA
+322,1998,industrial,ganadería,San Carlos,177.9,25.73,Alajuela,9.98869,-84.24833,SENARA
+323,2007,industrial,industria,Tempisque,109.9,4.32,Guanacaste,10.50052,-85.54676,SENARA
+324,1996,municipal,ganadería,San Carlos,78.4,27.26,Alajuela,10.01218,-84.27433,SENARA
+325,1982,doméstico,ganadería,Colima Superior,27.4,3.03,Heredia,10.26568,-83.99531,SENARA
+326,2003,agrícola,riego,Tortuguero,30.9,46.44,Limón,9.72474,-83.2945,SENARA
+327,1989,doméstico,consumo humano,Parrita,57.7,16.32,Puntarenas,8.72981,-83.25413,SENARA
+328,1987,doméstico,ganadería,Parrita,33.5,24.54,Puntarenas,8.58928,-83.54071,SENARA
+329,2005,industrial,consumo humano,Térraba,148.5,15.2,Puntarenas,8.56334,-83.64382,SENARA
+330,1998,doméstico,riego,Colima,89.5,28.58,Alajuela,10.98673,-84.66936,SENARA
+331,1998,agrícola,riego,Colima Superior,79.1,15.55,San José,9.6118,-84.05486,SENARA
+332,2020,municipal,industria,Colima Superior,156.8,5.56,Heredia,10.35902,-83.89109,SENARA
+333,1983,doméstico,riego,Tempisque,120.8,1.47,Guanacaste,10.33571,-84.94977,SENARA
+334,1984,municipal,industria,Parrita,57.5,27.68,Puntarenas,8.8416,-82.94921,SENARA
+335,1994,industrial,ganadería,Tárcoles,21.5,18.82,Puntarenas,8.49015,-82.87244,SENARA
+336,2024,doméstico,consumo humano,Barva,109.3,24.99,Heredia,10.11271,-84.08707,SENARA
+337,2005,municipal,ganadería,Tortuguero,95.2,38.51,Limón,9.61557,-83.41545,SENARA
+338,2011,agrícola,riego,Nicoya,104.1,20.34,Guanacaste,10.55112,-84.93352,SENARA
+339,2024,doméstico,consumo humano,Reventazón,92.9,7.55,Cartago,9.71397,-83.48242,SENARA
+340,1985,doméstico,consumo humano,Colima,110.2,22.35,San José,9.35095,-83.6457,SENARA
+341,2005,agrícola,industria,Nandayure,25.5,4.99,Guanacaste,10.32587,-85.10163,SENARA
+342,2000,doméstico,ganadería,Tempisque,29.3,34.82,Guanacaste,10.44613,-85.15072,SENARA
+343,1989,agrícola,consumo humano,Térraba,42.8,0.72,Puntarenas,9.5733,-84.25915,SENARA
+344,1988,municipal,industria,Colima,168.1,17.6,San José,9.83942,-84.18913,SENARA
+345,1997,doméstico,riego,Térraba,93.7,19.82,Puntarenas,9.08256,-83.13556,SENARA
+346,2021,agrícola,riego,Tempisque,114.1,21.83,Guanacaste,10.85913,-85.39364,SENARA
+347,2017,doméstico,consumo humano,Parrita,103.1,20.46,Puntarenas,9.27748,-83.21303,SENARA
+348,2009,doméstico,industria,Tárcoles,65.8,4.43,Puntarenas,8.60498,-83.49735,SENARA
+349,2013,doméstico,consumo humano,Colima Superior,62.1,1.55,San José,9.14679,-83.63985,SENARA
+350,1995,industrial,industria,Colima,73.6,15.49,San José,9.25505,-83.6812,SENARA
+351,1996,doméstico,industria,Parrita,127.7,32.21,Puntarenas,9.41986,-83.98133,SENARA
+352,2018,doméstico,ganadería,Colima,99.4,6.63,San José,9.92123,-84.22826,SENARA
+353,2007,industrial,consumo humano,San Carlos,151.8,35.6,Alajuela,10.92572,-84.78527,SENARA
+354,2019,municipal,riego,Matina,22.7,18.47,Limón,9.4968,-83.42048,SENARA
+355,2010,doméstico,industria,Colima Superior,122.3,31.06,Heredia,10.69035,-84.12794,SENARA
+356,1991,doméstico,industria,Colima,175.6,19.03,Alajuela,10.48367,-84.5665,SENARA
+357,2001,municipal,consumo humano,San Carlos,135.9,24.01,Alajuela,10.09005,-84.51112,SENARA
+358,1980,doméstico,riego,Térraba,132.8,25.12,Puntarenas,10.17532,-84.86771,SENARA
+359,2012,doméstico,ganadería,Térraba,91.0,9.58,Puntarenas,8.89609,-83.12178,SENARA
+360,1992,industrial,ganadería,Colima Superior,178.6,0.93,San José,9.15225,-83.64955,SENARA
+361,1980,municipal,riego,Barva,102.4,3.31,Heredia,10.45113,-84.12386,SENARA
+362,1994,doméstico,ganadería,Sixaola,31.1,33.68,Limón,10.35769,-83.46226,SENARA
+363,1998,doméstico,riego,Nicoya,132.9,16.71,Guanacaste,11.01066,-85.71249,SENARA
+364,2012,industrial,consumo humano,Colima Superior,81.8,33.31,Heredia,10.67123,-83.97449,SENARA
+365,2018,municipal,industria,Térraba,117.2,30.45,Puntarenas,8.9272,-83.47002,SENARA
+366,2007,doméstico,ganadería,Colima Superior,30.5,3.9,San José,9.58832,-83.89904,SENARA
+367,2009,agrícola,riego,Colima,139.5,31.55,Alajuela,10.20026,-84.4657,SENARA
+368,1988,industrial,ganadería,Tempisque,41.0,42.06,Guanacaste,10.89875,-85.89119,SENARA
+369,2023,industrial,industria,Barva,106.2,12.48,Heredia,10.38818,-84.00938,SENARA
+370,2012,agrícola,ganadería,Colima,197.7,39.59,Alajuela,10.1673,-84.66252,SENARA
+371,2017,agrícola,ganadería,Parrita,64.2,14.44,Puntarenas,8.78907,-83.41679,SENARA
+372,2017,municipal,ganadería,Colima Superior,129.7,18.68,San José,9.56665,-83.66556,SENARA
+373,2013,doméstico,industria,Reventazón,85.8,5.42,Cartago,9.54575,-83.51712,SENARA
+374,2006,doméstico,ganadería,Tempisque,150.3,28.4,Guanacaste,9.98191,-85.28223,SENARA
+375,1996,municipal,consumo humano,Tortuguero,106.4,11.75,Limón,9.53287,-83.13268,SENARA
+376,1990,agrícola,consumo humano,Tortuguero,110.0,42.58,Limón,9.65937,-82.97646,SENARA
+377,1995,doméstico,consumo humano,Tárcoles,134.4,14.27,Puntarenas,9.75133,-85.10093,SENARA
+378,1990,doméstico,industria,Colima Superior,76.9,10.15,San José,9.98195,-83.89707,SENARA
+379,2016,industrial,ganadería,Colima,102.7,7.62,Cartago,9.66994,-83.5409,SENARA
+380,1986,agrícola,riego,Colima Superior,88.4,4.99,San José,9.42967,-83.85929,SENARA
+381,2011,agrícola,riego,Nandayure,125.4,30.21,Guanacaste,10.5814,-84.97755,SENARA
+382,2018,industrial,riego,Colima Superior,128.8,22.01,San José,9.53276,-83.76675,SENARA
+383,1993,doméstico,consumo humano,Colima,69.4,26.42,Cartago,9.99345,-83.84891,SENARA
+384,2010,doméstico,riego,Barva,147.8,17.55,Heredia,10.633,-83.98089,SENARA
+385,1988,doméstico,consumo humano,Nandayure,119.3,41.48,Guanacaste,11.07972,-85.53909,SENARA
+386,1981,doméstico,consumo humano,Térraba,39.3,22.35,Puntarenas,9.65643,-84.6493,SENARA
+387,2024,doméstico,riego,Tortuguero,33.7,18.02,Limón,9.60479,-82.93178,SENARA
+388,2009,agrícola,ganadería,Tempisque,82.2,5.89,Guanacaste,9.86675,-85.31761,SENARA
+389,2014,doméstico,industria,Colima Superior,116.1,18.26,Heredia,10.65774,-84.09512,SENARA
+390,2008,industrial,industria,Tortuguero,48.3,48.22,Limón,10.22879,-83.71451,SENARA
+391,2023,agrícola,industria,Colima Superior,130.4,10.33,San José,9.72701,-84.3058,SENARA
+392,2000,agrícola,industria,Colima,161.2,21.23,San José,9.81579,-84.10923,SENARA
+393,2018,industrial,industria,Colima,48.4,2.69,San José,9.53368,-83.88116,SENARA
+394,2013,doméstico,ganadería,Barva,152.4,5.78,Heredia,10.38105,-83.90716,SENARA
+395,2010,doméstico,industria,Nicoya,67.1,37.05,Guanacaste,10.30825,-85.41066,SENARA
+396,1983,agrícola,riego,Parrita,104.9,0.7,Puntarenas,8.47281,-83.50773,SENARA
+397,2012,doméstico,consumo humano,Barva,90.8,4.74,Heredia,10.55212,-84.03988,SENARA
+398,2019,agrícola,industria,Térraba,148.5,0.7,Puntarenas,9.82958,-85.09935,SENARA
+399,2008,municipal,riego,Nicoya,96.8,4.28,Guanacaste,10.39264,-85.17851,SENARA
+400,2023,agrícola,riego,Sixaola,75.9,25.26,Limón,9.50249,-83.09662,SENARA
+401,2022,industrial,consumo humano,Parrita,20.4,19.64,Puntarenas,9.28477,-83.90614,SENARA
+402,2016,industrial,ganadería,Térraba,20.0,20.79,Puntarenas,9.84346,-85.18551,SENARA
+403,2018,municipal,riego,Colima,149.2,8.33,San José,9.78731,-84.31659,SENARA
+404,1992,municipal,consumo humano,Tempisque,153.6,30.54,Guanacaste,10.21238,-85.80937,SENARA
+405,1999,municipal,consumo humano,Tortuguero,90.4,2.51,Limón,9.7012,-83.25415,SENARA
+406,1985,agrícola,ganadería,Térraba,128.6,11.13,Puntarenas,8.81758,-83.11406,SENARA
+407,2023,agrícola,ganadería,Térraba,91.7,30.41,Puntarenas,9.85896,-85.13574,SENARA
+408,2004,agrícola,industria,Colima,76.8,23.3,Cartago,9.76067,-83.74543,SENARA
+409,2015,doméstico,riego,Colima,90.0,13.47,Cartago,9.93829,-83.84253,SENARA
+410,2024,doméstico,ganadería,Matina,118.5,18.37,Limón,9.86894,-83.04528,SENARA
+411,2012,municipal,riego,Tárcoles,30.0,13.53,Puntarenas,8.7038,-83.30724,SENARA
+412,2024,agrícola,ganadería,Colima,127.0,28.77,Cartago,9.91635,-83.54422,SENARA
+413,1998,agrícola,consumo humano,Colima Superior,78.2,2.7,Heredia,10.10752,-84.04468,SENARA
+414,2015,doméstico,consumo humano,Barva,36.7,24.35,Alajuela,10.82888,-84.47008,SENARA
+415,1997,doméstico,ganadería,Matina,44.3,14.65,Limón,9.12469,-82.94878,SENARA
+416,2019,industrial,industria,Barva,152.3,5.55,Heredia,10.58699,-83.92745,SENARA
+417,2005,municipal,consumo humano,Térraba,134.9,30.21,Puntarenas,9.65595,-85.11699,SENARA
+418,2002,doméstico,industria,San Carlos,38.0,19.85,Alajuela,10.58861,-84.51883,SENARA
+419,2024,doméstico,consumo humano,Nicoya,143.7,39.99,Guanacaste,10.27584,-85.64104,SENARA
+420,1982,municipal,riego,Barva,143.4,17.09,Heredia,10.58879,-83.85472,SENARA
+421,2002,agrícola,industria,Nandayure,114.8,40.28,Guanacaste,10.55099,-85.56374,SENARA
+422,2014,agrícola,riego,Colima Superior,136.5,3.77,San José,9.60289,-84.11551,SENARA
+423,2021,doméstico,consumo humano,Nandayure,159.3,3.56,Guanacaste,10.37654,-84.82478,SENARA
+424,1989,industrial,consumo humano,Colima Superior,50.8,9.06,San José,9.19014,-83.54587,SENARA
+425,1993,agrícola,riego,Barva,186.2,21.23,Alajuela,10.89529,-84.99282,SENARA
+426,2008,municipal,riego,Barva,82.3,6.66,Heredia,10.42048,-84.09084,SENARA
+427,2021,industrial,ganadería,Nandayure,35.4,6.55,Guanacaste,10.3831,-85.5404,SENARA
+428,2018,municipal,ganadería,San Carlos,92.3,11.74,Alajuela,10.81356,-84.6632,SENARA
+429,2017,agrícola,riego,Tempisque,147.9,44.77,Guanacaste,10.55241,-85.2707,SENARA
+430,1993,doméstico,riego,Colima,71.9,1.49,Cartago,9.97958,-83.74255,SENARA
+431,1999,industrial,ganadería,Colima,128.2,35.47,Alajuela,10.45844,-84.72385,SENARA
+432,2021,municipal,consumo humano,Nandayure,29.9,42.43,Guanacaste,10.28284,-84.95328,SENARA
+433,1986,agrícola,consumo humano,Matina,87.9,12.88,Limón,10.22916,-83.44354,SENARA
+434,2019,agrícola,consumo humano,Sixaola,75.1,26.87,Limón,9.46101,-83.40502,SENARA
+435,2004,agrícola,consumo humano,Tortuguero,27.7,20.9,Limón,9.45594,-83.11311,SENARA
+436,1986,doméstico,industria,San Carlos,196.5,9.71,Alajuela,10.24233,-84.49958,SENARA
+437,1992,doméstico,riego,Barva,122.1,26.2,Heredia,10.42972,-84.11938,SENARA
+438,1985,industrial,ganadería,Barva,49.9,34.17,Heredia,10.45823,-83.96333,SENARA
+439,2011,doméstico,industria,Tárcoles,113.3,6.58,Puntarenas,10.01977,-84.86608,SENARA
+440,2011,doméstico,consumo humano,Reventazón,62.6,20.67,Cartago,9.85185,-83.8199,SENARA
+441,2020,agrícola,industria,Nicoya,117.7,36.56,Guanacaste,10.64959,-85.27562,SENARA
+442,1984,doméstico,consumo humano,Nicoya,127.9,17.23,Guanacaste,11.13277,-85.56486,SENARA
+443,1990,agrícola,industria,Nicoya,56.5,9.24,Guanacaste,10.21084,-84.94438,SENARA
+444,2002,doméstico,ganadería,Tempisque,74.3,29.79,Guanacaste,11.09543,-85.59656,SENARA
+445,1997,doméstico,industria,San Carlos,89.1,25.88,Alajuela,10.90101,-84.39165,SENARA
+446,1992,industrial,industria,Sixaola,55.9,5.54,Limón,9.55012,-82.6991,SENARA
+447,1987,doméstico,consumo humano,Reventazón,48.4,28.42,Cartago,9.81795,-83.6665,SENARA
+448,2008,agrícola,ganadería,Parrita,82.4,7.21,Puntarenas,8.77716,-83.27319,SENARA
+449,2016,agrícola,industria,Colima,151.6,4.72,San José,9.54113,-83.69646,SENARA
+450,1983,doméstico,consumo humano,Reventazón,92.5,17.77,Cartago,9.61878,-83.68562,SENARA
+451,1987,doméstico,consumo humano,Matina,21.7,20.59,Limón,10.283,-83.69992,SENARA
+452,2006,municipal,ganadería,Barva,54.6,29.71,Heredia,10.716,-84.05022,SENARA
+453,1990,doméstico,industria,Barva,76.2,4.27,Heredia,10.61442,-83.88976,SENARA
+454,2015,doméstico,consumo humano,Tempisque,46.8,6.04,Guanacaste,10.66097,-85.64413,SENARA
+455,2015,agrícola,industria,Colima Superior,29.4,4.26,Heredia,9.98992,-84.11934,SENARA
+456,2009,municipal,riego,Matina,79.9,19.04,Limón,9.41177,-82.96655,SENARA
+457,2010,doméstico,riego,Colima,99.9,31.28,Alajuela,10.59403,-84.18635,SENARA
+458,2001,industrial,industria,Tárcoles,123.3,17.32,Puntarenas,9.31032,-83.18745,SENARA
+459,2018,doméstico,consumo humano,Reventazón,88.3,24.72,Cartago,9.71757,-83.87296,SENARA
+460,1995,doméstico,ganadería,Tortuguero,107.5,39.62,Limón,9.41277,-82.96948,SENARA
+461,1986,doméstico,consumo humano,Parrita,47.2,4.71,Puntarenas,9.67489,-84.66896,SENARA
+462,2022,doméstico,ganadería,Parrita,57.1,25.66,Puntarenas,9.05337,-82.85978,SENARA
+463,1980,industrial,riego,Barva,123.2,21.58,Alajuela,10.81907,-84.35862,SENARA
+464,1989,industrial,ganadería,Nandayure,164.9,37.51,Guanacaste,10.40566,-84.89514,SENARA
+465,2024,doméstico,riego,Reventazón,35.3,23.19,Cartago,9.90401,-83.94409,SENARA
+466,2024,industrial,ganadería,Térraba,64.9,0.94,Puntarenas,10.26589,-84.68752,SENARA
+467,2005,agrícola,riego,Colima,77.3,7.47,Alajuela,10.37592,-84.3023,SENARA
+468,1988,doméstico,ganadería,Matina,59.7,2.88,Limón,9.35935,-83.22136,SENARA
+469,1989,doméstico,consumo humano,Barva,53.0,6.61,Heredia,10.44302,-83.86897,SENARA
+470,2012,agrícola,consumo humano,Tempisque,111.3,11.79,Guanacaste,10.63896,-85.46499,SENARA
+471,1999,agrícola,ganadería,Tárcoles,148.5,12.46,Puntarenas,9.16821,-83.14124,SENARA
+472,2013,doméstico,consumo humano,Nandayure,64.5,22.72,Guanacaste,10.30731,-85.62918,SENARA
+473,1984,doméstico,riego,Colima Superior,28.9,29.34,Heredia,10.71322,-83.93663,SENARA
+474,2017,agrícola,consumo humano,Sixaola,50.0,32.78,Limón,10.49188,-83.6821,SENARA
+475,1997,doméstico,riego,San Carlos,100.1,37.78,Alajuela,9.94422,-84.2973,SENARA
+476,2007,agrícola,consumo humano,Colima,92.3,2.56,Cartago,9.8529,-83.57709,SENARA
+477,2003,municipal,riego,Barva,135.4,20.97,Heredia,10.30873,-84.05878,SENARA
+478,1987,agrícola,riego,Nicoya,137.4,13.72,Guanacaste,10.86711,-85.43448,SENARA
+479,2003,doméstico,industria,Colima Superior,120.9,24.99,San José,9.91775,-84.3754,SENARA
+480,1981,doméstico,consumo humano,Nandayure,117.1,36.62,Guanacaste,10.11125,-85.31992,SENARA
+481,1989,agrícola,ganadería,Parrita,100.4,27.87,Puntarenas,8.95857,-82.73177,SENARA
+482,2013,doméstico,riego,Tortuguero,67.3,7.65,Limón,10.42404,-83.77044,SENARA
+483,2004,agrícola,industria,Nandayure,122.2,24.73,Guanacaste,10.88994,-85.75476,SENARA
+484,2015,industrial,consumo humano,Reventazón,97.0,18.86,Cartago,9.73142,-83.67809,SENARA
+485,1998,industrial,industria,Barva,65.8,5.37,Alajuela,10.27016,-84.3736,SENARA
+486,1985,agrícola,riego,Colima,48.9,10.73,San José,9.732,-84.47854,SENARA
+487,1996,agrícola,ganadería,Tempisque,44.4,6.24,Guanacaste,10.85538,-85.61031,SENARA
+488,1992,industrial,consumo humano,Barva,153.4,17.09,Heredia,10.69509,-84.10053,SENARA
+489,1991,agrícola,ganadería,Barva,34.9,38.84,Alajuela,10.64333,-84.66968,SENARA
+490,2020,agrícola,consumo humano,Nicoya,149.1,25.64,Guanacaste,10.58392,-84.94252,SENARA
+491,2006,municipal,ganadería,San Carlos,185.1,16.49,Alajuela,10.66366,-84.88172,SENARA
+492,2007,doméstico,consumo humano,Colima Superior,165.8,5.14,San José,9.91041,-84.32426,SENARA
+493,2015,doméstico,consumo humano,Nicoya,159.2,14.14,Guanacaste,10.24934,-85.37879,SENARA
+494,1983,industrial,industria,Barva,138.5,5.22,Heredia,10.26793,-84.06881,SENARA
+495,1991,agrícola,riego,San Carlos,84.3,2.69,Alajuela,10.9401,-84.53256,SENARA
+496,2023,municipal,consumo humano,San Carlos,178.9,38.7,Alajuela,10.90845,-84.36052,SENARA
+497,1999,doméstico,riego,Colima,121.7,38.98,Alajuela,10.20149,-84.57578,SENARA
+498,2020,doméstico,riego,Reventazón,74.4,27.78,Cartago,9.79977,-83.88213,SENARA
+499,2004,agrícola,riego,Colima,84.1,16.63,Alajuela,10.39234,-84.75622,SENARA
+500,1999,doméstico,riego,Nicoya,29.8,8.61,Guanacaste,10.48759,-85.25103,SENARA
+501,1986,industrial,ganadería,Tempisque,138.5,23.94,Guanacaste,10.12315,-85.36451,SENARA
+502,2002,agrícola,riego,Barva,114.0,2.41,Alajuela,10.95404,-85.17233,SENARA
+503,2018,doméstico,consumo humano,Tempisque,71.3,2.04,Guanacaste,10.25505,-85.42757,SENARA
+504,2020,agrícola,riego,Barva,86.4,20.61,Heredia,10.31228,-84.02508,SENARA
+505,2017,agrícola,consumo humano,Colima Superior,107.5,22.24,San José,9.32263,-83.7788,SENARA
+506,2012,industrial,ganadería,Colima,35.7,17.78,San José,10.04701,-83.97398,SENARA
+507,2010,industrial,industria,Colima,174.7,18.94,Alajuela,10.5933,-84.71322,SENARA
+508,1996,agrícola,industria,Térraba,44.6,24.9,Puntarenas,9.00948,-83.06313,SENARA
+509,1984,industrial,ganadería,Térraba,135.1,24.27,Puntarenas,10.13947,-84.7204,SENARA
+510,1991,doméstico,industria,Colima,85.0,15.91,Cartago,9.7087,-83.4335,SENARA
+511,2006,doméstico,industria,Colima,36.1,2.2,San José,9.81343,-84.2054,SENARA
+512,1984,doméstico,riego,Nicoya,134.9,3.01,Guanacaste,10.4555,-84.81381,SENARA
+513,1987,doméstico,industria,Nandayure,64.4,35.13,Guanacaste,9.83477,-85.28954,SENARA
+514,2015,industrial,industria,Colima,89.0,27.79,Cartago,9.79955,-83.5926,SENARA
+515,1985,doméstico,consumo humano,Tempisque,88.2,44.66,Guanacaste,10.36756,-85.31308,SENARA
+516,2016,industrial,ganadería,Colima,48.5,23.01,Alajuela,10.73812,-84.41027,SENARA
+517,2012,agrícola,riego,San Carlos,123.5,25.16,Alajuela,10.75067,-84.31683,SENARA
+518,1989,industrial,ganadería,Barva,105.9,13.77,Heredia,9.96578,-84.10364,SENARA
+519,2005,municipal,consumo humano,Térraba,38.6,20.61,Puntarenas,10.09288,-84.86842,SENARA
+520,1986,doméstico,consumo humano,Térraba,138.8,9.92,Puntarenas,9.18797,-83.33298,SENARA
+521,2003,doméstico,consumo humano,Nicoya,95.1,7.84,Guanacaste,10.03625,-85.70724,SENARA
+522,2007,industrial,consumo humano,Tárcoles,65.3,12.55,Puntarenas,8.94078,-82.7839,SENARA
+523,2014,doméstico,ganadería,Barva,33.5,16.12,Heredia,10.68297,-83.93881,SENARA
+524,1991,agrícola,consumo humano,Tárcoles,61.3,2.62,Puntarenas,8.60434,-83.06799,SENARA
+525,2021,doméstico,consumo humano,San Carlos,80.9,34.35,Alajuela,10.7539,-84.94247,SENARA
+526,2001,industrial,riego,Tempisque,86.2,9.94,Guanacaste,10.66163,-85.66555,SENARA
+527,2014,municipal,ganadería,Sixaola,17.1,39.66,Limón,9.77258,-83.15788,SENARA
+528,1986,doméstico,consumo humano,Colima Superior,130.7,14.21,San José,9.9449,-84.21479,SENARA
+529,2004,municipal,ganadería,Colima,33.7,32.56,Alajuela,10.87801,-84.49779,SENARA
+530,1991,doméstico,ganadería,Colima Superior,140.5,10.34,Heredia,10.50358,-84.07465,SENARA
